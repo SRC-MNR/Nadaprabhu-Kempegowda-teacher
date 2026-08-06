@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<title>ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ ಭಾಷಣಗಳು</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2d1810;
+    --sub:#5c3a21;
+    --accent:#8d2600;
+    --accent2:#b45309;
+    --paper:#fffdf8;
+    --border:#8d2600;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body{
+    margin:0;
+    padding:30px 16px;
+    background:#faf3eb;
+    font-family:'Noto Sans Kannada','Baloo Tamma 2',sans-serif;
+    color:var(--ink);
+  }
+  .toolbar{
+    max-width:900px;
+    margin:0 auto 24px auto;
+    display:flex;
+    justify-content:center;
+  }
+  .print-btn{
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    padding:12px 26px;
+    border-radius:10px;
+    font-family:inherit;
+    font-weight:700;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 6px 14px rgba(141,38,0,0.25);
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .2s ease;
+  }
+  .print-btn:hover{transform:translateY(-2px);}
+
+  .page-title{
+    max-width:900px;
+    margin:0 auto 30px auto;
+    text-align:center;
+  }
+  .page-title h1{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:32px;
+    font-weight:800;
+    color:var(--accent);
+    margin:0 0 6px 0;
+  }
+  .page-title p{
+    font-size:15px;
+    color:var(--sub);
+    margin:0;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .speech-card{
+    max-width:900px;
+    margin:0 auto 40px auto;
+    background:var(--paper);
+    border:3px solid var(--border);
+    border-radius:22px;
+    padding:40px 44px;
+    position:relative;
+    box-shadow:0 12px 30px rgba(141,38,0,0.12);
+    page-break-inside:avoid;
+    page-break-after:always;
+  }
+  .speech-card::before{
+    content:"";
+    position:absolute;
+    inset:10px;
+    border:1px solid var(--accent2);
+    border-radius:14px;
+    pointer-events:none;
+  }
+  .speech-number{
+    position:absolute;
+    top:-22px;
+    left:36px;
+    background:var(--accent2);
+    color:#fff;
+    font-weight:800;
+    font-size:15px;
+    padding:6px 18px;
+    border-radius:20px;
+    border:2px solid var(--accent);
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+  .speech-title{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:24px;
+    font-weight:700;
+    color:var(--accent);
+    text-align:center;
+    margin:10px 0 22px 0;
+    padding-bottom:16px;
+    border-bottom:2px dashed var(--accent2);
+    page-break-after: avoid;
+  }
+  .speech-body p{
+    font-size:18px;
+    line-height:1.95;
+    color:var(--ink);
+    margin:0 0 18px 0;
+    text-align:justify;
+  }
+  .speech-body p:first-child{
+    font-weight:600;
+    color:var(--accent);
+  }
+  .speech-close{
+    text-align:center;
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-weight:800;
+    font-size:20px;
+    color:var(--accent);
+    margin-top:24px;
+    padding-top:16px;
+    border-top:2px dashed var(--accent2);
+  }
+  .footer-note{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+    color:var(--sub);
+    font-size:13px;
+    padding-bottom:20px;
+  }
+
+  @media print{
+    body{background:#fff;padding:0;}
+    .toolbar{display:none;}
+    .page-title{margin-top:20px;}
+    .speech-card{
+      box-shadow:none;
+      margin:0 auto 0 auto;
+      border-width:2.5px;
+    }
+    .footer-note{display:none;}
+  }
+  @page{
+    size:A4;
+    margin:14mm;
+  }
+</style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="print-btn" onclick="window.print()">🖨️ ಪ್ರಿಂಟ್ ತೆಗೆದುಕೊಳ್ಳಿ</button>
+  </div>
+
+  <div class="page-title">
+    <h1>🏰 ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ ಭಾಷಣಗಳು</h1>
+    <p>ಬೆಂಗಳೂರಿನ ನಿರ್ಮಾತೃ - ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿಶೇಷ ಸಂಗ್ರಹ</p>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 1</div>
+    <div class="speech-title">ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡರ ದೂರದೃಷ್ಟಿ ಮತ್ತು ಬೆಂಗಳೂರು ನಗರ ನಿರ್ಮಾಣ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರೇ, ನನ್ನೆಲ್ಲಾ ಸಹೋದ್ಯೋಗಿ ಮಿತ್ರರೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ವಿದ್ಯಾರ್ಥಿ ವಿದ್ಯಾರ್ಥಿನಿಯರೇ, ಎಲ್ಲರಿಗೂ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ನಮ್ಮ ಹೆಮ್ಮೆಯ ಸಿಲಿಕಾನ್ ಸಿಟಿ, ಆಧುನಿಕ ಬೆಂಗಳೂರು ನಗರದ ನಿರ್ಮಾತೃ, ದಕ್ಷ ಆಡಳಿತಗಾರ ಹಾಗೂ ದೂರದೃಷ್ಟಿಯ ನಾಯಕ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡರ ಜನ್ಮದಿನವನ್ನು ನಾವೆಲ್ಲರೂ ಅತ್ಯಂತ ಹೆಮ್ಮೆಯಿಂದ ಆಚರಿಸುತ್ತಿದ್ದೇವೆ. 16ನೇ ಶತಮಾನದಲ್ಲೇ ಅವರು ಕಲ್ಪಿಸಿಕೊಂಡ ಬೆಂಗಳೂರು ನಗರವು ಇಂದು ವಿಶ್ವಮಟ್ಟದಲ್ಲಿ ಪ್ರಸಿದ್ಧಿ ಪಡೆದಿದೆ ಎಂದರೆ ಅದಕ್ಕೆ ಅವರ ದಿವ್ಯ ದೃಷ್ಟಿಯೇ ಕಾರಣ.</p>
+      <p>ಕೆಂಪೇಗೌಡರು ಕೇವಲ ಕೋಟೆ-ಕೊತ್ತಲುಗಳನ್ನು ನಿರ್ಮಿಸಲಿಲ್ಲ, ಬದಲಿಗೆ ವೃತ್ತಿಪರ ಪೇಟೆಗಳು, ವಿಶಾಲವಾದ ರಸ್ತೆಗಳು, ಕೆರೆಗಳು ಮತ್ತು ಉದ್ಯಾನಗಳನ್ನು ಒಳಗೊಂಡ ಅತ್ಯಂತ ವೈಜ್ಞಾನಿಕವಾದ ನಗರ ನಿರ್ಮಾಣದ ಮಾದರಿಯನ್ನು ಜಗತ್ತಿಗೆ ನೀಡಿದರು. ಅವರ ಆಡಳಿತವು ಜನಪರ ಮತ್ತು ಅಭಿವೃದ್ಧಿಪರವಾಗಿತ್ತು.</p>
+      <p>ಶಿಕ್ಷಕರಾದ ನಾವು ಕೆಂಪೇಗೌಡರ ದೂರದೃಷ್ಟಿ ಮತ್ತು ನಾಯಕತ್ವ ಗುಣಗಳನ್ನು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪರಿಚಯಿಸಬೇಕು.</p>
+    </div>
+    <div class="speech-close">ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡರಿಗೆ ಜೈ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 2</div>
+    <div class="speech-title">ಕೆಂಪೇಗೌಡರ ಜಲ ನಿರ್ವಹಣೆ ಮತ್ತು ಕೆರೆಗಳ ನಿರ್ಮಾಣ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೆ, ಹಿರಿಯ ಗುರುಗಳೇ ಮತ್ತು ನನ್ನ ಮುದ್ದು ವಿದ್ಯಾರ್ಥಿಗಳೇ, ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಕೆಂಪೇಗೌಡ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು.</p>
+      <p>ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡರು ಬೆಂಗಳೂರು ನಗರವನ್ನು ಸ್ಥಾಪಿಸಿದಾಗ, ಅಲ್ಲಿ ನೀರಿನ ಕೊರತೆ ನೀಗಿಸಲು ನೂರಾರು ಕೆರೆಗಳನ್ನು ನಿರ್ಮಿಸಿದರು. ಕೆಂಪಾಂಬುಧಿ ಕೆರೆ, ಧರ್ಮಬುಧಿ ಕೆರೆ ಹಾಗೂ ಇತರೆ ಜಲಮೂಲಗಳನ್ನು ಸೃಷ್ಟಿಸಿ, ಮಳೆನೀರು ವ್ಯರ್ಥವಾಗದಂತೆ ತಡೆದು ಜನ-ಜಾನುವಾರುಗಳಿಗೆ ನೀರಿನ ವ್ಯವಸ್ಥೆ ಮಾಡಿದರು. ಅವರ ಈ ಜಲ ಸಂರಕ್ಷಣೆಯ ನೀತಿಯು ಅಂದಿಗೂ, ಇಂದಿಗೂ ಮತ್ತು ಎಂದೆಂದಿಗೂ ಪ್ರಸ್ತುತವಾಗಿದೆ.</p>
+      <p>ಇಂದಿನ ಆಧುನಿಕ ಯುಗದಲ್ಲಿ ನಾವು ನೀರಿನ ಸಂರಕ್ಷಣೆಯ ಮಹತ್ವವನ್ನು ಮರೆಯುತ್ತಿರುವಾಗ, ನೂರಾರು ವರ್ಷಗಳ ಹಿಂದೆಯೇ ಕೆಂಪೇಗೌಡರು ಹಾಕಿಕೊಟ್ಟ ಜಲ ನಿರ್ವಹಣೆಯ ಪಾಠ ನಮಗೆಲ್ಲರಿಗೂ ಮಾದರಿಯಾಗಿದೆ.</p>
+      <p>ಮಕ್ಕಳೇ, ನಾವೆಂದಿಗೂ ನೀರನ್ನು ಪೋಲು ಮಾಡದೆ, ಮಳೆನೀರನ್ನು ಉಳಿಸುವ ಮೂಲಕ ಜಲ ಸಂರಕ್ಷಣೆಗೆ ಕೈಜೋಡಿಸೋಣ.</p>
+    </div>
+    <div class="speech-close">ಜಲ ಸಂರಕ್ಷಣೆ ನಮ್ಮೆಲ್ಲರ ಕರ್ತವ್ಯ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 3</div>
+    <div class="speech-title">ನಾಲ್ಕು ದಿಕ್ಕುಗಳ ಗೋಪುರಗಳು ಮತ್ತು ಬೆಂಗಳೂರಿನ ಹೆಗ್ಗುರುತುಗಳು</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಅತಿಥಿಗಳೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ಸಹೋದ್ಯೋಗಿಗಳೇ, ಎಲ್ಲರಿಗೂ ನಮಸ್ಕಾರ.</p>
+      <p>ಬೆಂಗಳೂರು ನಗರದ ಭವಿಷ್ಯದ ವಿಸ್ತರಣೆಯನ್ನು ಮೊದಲೇ ಊಹಿಸಿದ ಕೆಂಪೇಗೌಡರು, ಬೆಂಗಳೂರಿನ ನಾಲ್ಕು ಮೂಲೆಗಳಲ್ಲಿ ಅಂದರೆ ಲಕ್ಕಸಂದ್ರ, ಹಲ್ಸೂರು, ಕೆಂಗೇರಿ ಮತ್ತು ಯಲಹಂಕಗಳಲ್ಲಿ ನಾಲ್ಕು ವೀಕ್ಷಣಾ ಗೋಪುರಗಳನ್ನು (ಕೆಂಪೇಗೌಡ ಗೋಪುರಗಳು) ನಿರ್ಮಿಸಿದರು. ನಗರವು ಈ ಗಡಿಗಳನ್ನು ಮೀರಿ ಬೆಳೆಯಬಾರದು ಅಥವಾ ನಗರದ ವಿಸ್ತರಣೆ ವ್ಯವಸ್ಥಿತವಾಗಿರಬೇಕು ಎಂಬ ಅವರ ದೂರದೃಷ್ಟಿ ಅಚ್ಚರಿಯುಂಟುಮಾಡುವಂತಹುದು.</p>
+      <p>ಅವರು ನಿರ್ಮಿಸಿದ ಮೇಖ್ರಿ ಸರ್ಕಲ್ ಬಳಿಯ ಕಲ್ಲಿದೇವರು, ಬಸವನಗುಡಿಯ ಬಸವಣ್ಣ ದೇವಸ್ಥಾನ, ಸೋಮೇಶ್ವರ ದೇವಸ್ಥಾನಗಳು ಬೆಂಗಳೂರಿನ ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆಯ ಪ್ರತೀಕಗಳಾಗಿವೆ.</p>
+      <p>ಶಿಕ್ಷಕರಾದ ನಾವು ನಮ್ಮ ಬೆಂಗಳೂರಿನ ಇತಿಹಾಸ ಮತ್ತು ಹೆಮ್ಮೆಯ ಪರಂಪರೆಯನ್ನು ಮಕ್ಕಳಿಗೆ ತಿಳಿಸಿಕೊಡಬೇಕು.</p>
+    </div>
+    <div class="speech-close">ಐತಿಹಾಸಿಕ ಬೆಂಗಳೂರು ನಮ್ಮ ಹೆಮ್ಮೆ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 4</div>
+    <div class="speech-title">ವೃತ್ತಿಪರ ಪೇಟೆಗಳು ಮತ್ತು ಸಾಮಾಜಿಕ ಸಮಾನತೆಯ ಆಡಳಿತ</div>
+    <div class="speech-body">
+      <p>ಸಭೆಯಲ್ಲಿರುವ ಹಿರಿಯರೆ ಹಾಗೂ ನನ್ನ ಮುದ್ದು ಮಕ್ಕಳೇ, ಇಂದಿನ ಈ ವಿಶೇಷ ದಿನದ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಕೆಂಪೇಗೌಡರು ಬೆಂಗಳೂರಿನಲ್ಲಿ ವಿವಿಧ ವೃತ್ತಿಪರರಿಗೆ ಪ್ರತ್ಯೇಕ ಪೇಟೆಗಳನ್ನು ನಿರ್ಮಿಸಿದರು. ಅಕ್ಕಸಾಲಿಗರಿಗೆ ಅಕ್ಕಿಪೇಟೆ, ನೇಕಾರರಿಗೆ ಹಳೆಪೇಟೆ, ಕುಂಬಾರರಿಗೆ ಕುಂಬಾರಪೇಟೆ ಹೀಗೆ ಪ್ರತಿಯೊಂದು ವೃತ್ತಿಯವರಿಗೂ ಅನುಕೂಲವಾಗುವಂತೆ ಪೇಟೆಗಳನ್ನು ವಿಂಗಡಿಸಿ, ಆರ್ಥಿಕ ಸ್ವಾವಲಂಬನೆಗೆ ಮುನ್ನುಡಿ ಬರೆದರು.</p>
+      <p>ಅವರ ಆಡಳಿತದಲ್ಲಿ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಸಮಾನ ಅವಕಾಶಗಳು ಸಿಕ್ಕವು ಮತ್ತು ವ್ಯಾಪಾರ-ವ್ಯವಹಾರಗಳು ಅಭಿವೃದ್ಧಿಗೊಂಡವು. ಧರ್ಮ, ಜಾತಿಗಳನ್ನು ಮೀರಿ ಎಲ್ಲರಿಗೂ ಆಶ್ರಯ ನೀಡಿದ ಕೀರ್ತಿ ನಾಡಪ್ರಭುಗಳಿಗೆ ಸಲ್ಲುತ್ತದೆ.</p>
+      <p>ಮಕ್ಕಳೇ, ಕಾಯಕವೇ ಕಲ್ಪತರು ಎಂಬುದನ್ನು ಅರಿತು, ಹಿರಿಯರ ಸಾಧನೆಗಳನ್ನು ಸ್ಮರಿಸಿ ಮುನ್ನಡೆಯೋಣ.</p>
+    </div>
+    <div class="speech-close">ಕಾಯಕ ನಿಷ್ಠೆಯೇ ಯಶಸ್ಸಿನ ಮಂತ್ರ!</div>
+  </div>
+
+  <div class="speech-card" style="page-break-after:auto;">
+    <div class="speech-number">ಭಾಷಣ 5</div>
+    <div class="speech-title">ಕೆಂಪೇಗೌಡ ಜಯಂತಿಯ ಮಹತ್ವ ಮತ್ತು ನಮ್ಮ ಜವಾಬ್ದಾರಿ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೇ ಮತ್ತು ನನ್ನೆಲ್ಲಾ ಆತ್ಮೀಯ ವಿದ್ಯಾರ್ಥಿ ಮಿತ್ರರೇ, ಎಲ್ಲರಿಗೂ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಇಂದು ನಾವು ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡರ ಜಯಂತಿಯನ್ನು ಆಚರಿಸುವ ಮೂಲಕ ಅವರ ತ್ಯಾಗ, ಪರಿಶ್ರಮ ಮತ್ತು ದೂರದೃಷ್ಟಿಯನ್ನು ಸ್ಮರಿಸುತ್ತಿದ್ದೇವೆ. ಬೆಂಗಳೂರಿನ ಅಭಿವೃದ್ಧಿಗೆ ಬುನಾದಿ ಹಾಕಿದ ಮಹಾನ್ ಚೇತನದ ಆದರ್ಶಗಳನ್ನು ನಮ್ಮ ಜೀವನದಲ್ಲಿ ಅಳವಡಿಸಿಕೊಳ್ಳುವುದು ನಮ್ಮೆಲ್ಲರ ಕರ್ತವ್ಯವಾಗಿದೆ.</p>
+      <p>ವಿದ್ಯಾರ್ಥಿಗಳಾದ ನೀವು ಬೆಂಗಳೂರಿನಂತಹ ಸುಂದರ ನಗರದಲ್ಲಿ ಕಲಿಯುತ್ತಿರುವುದು ಹೆಮ್ಮೆಯ ಸಂಗತಿ. ಪರಿಸರವನ್ನು ರಕ್ಷಿಸುತ್ತಾ, ನಗರದ ಸ್ವಚ್ಛತೆ ಮತ್ತು ಸೌಂದರ್ಯವನ್ನು ಕಾಪಾಡಲು ನೀವೆಲ್ಲರೂ ಕೈಜೋಡಿಸಬೇಕು. ಕೆಂಪೇಗೌಡರ ಜಯಂತಿಯು ನಮ್ಮ ಬದುಕಿನಲ್ಲಿ ಹೊಸ ಸ್ಫೂರ್ತಿಯನ್ನು ತರಲಿ.</p>
+      <p>ಮತ್ತೊಮ್ಮೆ ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಕೆಂಪೇಗೌಡ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+    </div>
+    <div class="speech-close">ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡರು ಅಮರರಾಗಲಿ!</div>
+  </div>
+
+  <div class="footer-note">ಪ್ರತಿ ಭಾಷಣವೂ ಪ್ರಿಂಟ್ ಮಾಡಿದಾಗ ಪ್ರತ್ಯೇಕ ಪುಟದಲ್ಲಿ ಮೂಡುತ್ತದೆ</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
